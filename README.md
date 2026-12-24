@@ -75,9 +75,6 @@ AI-Blog-Writing-Agent/
 │   ├── orchestrator.py
 │   ├── worker.py
 │   ├── reducer.py
-│   ├── image_generator.py
-│   └── image_jobs.py
-├── generated_images/
 └── test_*.py
 ```
 
