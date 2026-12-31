@@ -83,7 +83,7 @@ AI-Blog-Writing-Agent/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/TIA1106/AI-Blog-Writing-Agent.git
 cd AI-Blog-Writing-Agent
 ```
 
